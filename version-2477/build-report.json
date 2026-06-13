@@ -1,0 +1,12 @@
+{
+  "movies_parsed": 2000,
+  "html_files": 2014,
+  "detail_pages": 2000,
+  "category_pages": 10,
+  "m3u8_sources": 20,
+  "missing_baidu": [],
+  "visible_forbidden_hits": [],
+  "format_flags": [],
+  "zip_path": "/mnt/data/movie_static_site.zip",
+  "zip_size": 10836552
+}
